@@ -1,0 +1,60 @@
+# --- Python & uv (commit pyproject.toml and uv.lock) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+.env
+
+# --- Editors & Jupyter ---
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.jupyter/
+
+# --- Personal Claude Code rules ---
+CLAUDE.local.md
+
+# --- Data (license + size) ---
+data/raw/*
+data/processed/*
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# --- Official scorer (license) ---
+scorer/*
+
+# --- Model weights & checkpoints ---
+/models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.h5
+*.onnx
+*.safetensors
+*.gguf
+
+# --- Outputs & experiment tracking ---
+outputs/*
+logs/
+wandb/
+mlruns/
+*.html
+
+# --- OS & temp ---
+.DS_Store
+*.tmp
+
+# --- Exceptions: keep these tracked ---
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!scorer/.gitkeep
+!outputs/.gitkeep
+!splits/*.csv
+!submissions/**
